@@ -38,8 +38,3 @@ Improve patient care by:
 - Enabling early risk identification
 - Supporting medical decision-making
 
-## Contributions Welcome
-Open to collaborations, suggestions, and improvements in medical machine learning predictive modeling.
-
----
-*Bridging Data Science and Healthcare*
